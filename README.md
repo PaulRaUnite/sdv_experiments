@@ -10,6 +10,22 @@ To run the simulator, execute the python code with the following command:
 ```
 python simulator.py
 ```
+## Use cases
+Automatic Emergency Braking System (AEBS)
+- Designed to avoid or mitigate collisions
+- Warning when object crosses the farthest zone
+- Automatic braking when object is too close
+
+![](./aebs_architecture.png)
+
+![](./aebs_principle.png)
+
+### Results
+#### Full example
+![](./results/full.png)
+
+#### Reduced example
+![](./results/simple.png)
 
 ## MRTCCSL
 ### Installation

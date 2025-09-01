@@ -30,7 +30,6 @@ type 'n aebsimple_config =
 let sigma n (l, r) =
   let dev = (r - l) / of_int (Int.mul 2 n) in
   let mean = l + ((r - l) / of_int 2) in
-  (* Printf.printf "mean: %s dev:%s\n" (N.to_string mean) (N.to_string dev); *)
   Automata.Simple.Normal { mean; dev }
 ;;
 
